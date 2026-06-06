@@ -26,6 +26,8 @@ Our vision is to create a world where sustainability and profitability move toge
 ## Projects
 
 - **ReVivo Circularity** — Circular economy, traceability, compliance, and resource recovery platform.
+  - 🌐 https://circularity.gorevivo.com
+  - 📸 https://instagram.com/revivocircularity
 - **RRR–Liionyx** — *Power Resurrected. Value Redefined.*
 - **RRR–eCycle** — *We Extract the Future From the Past.*
 - **RRR–LubeLoop** — *Lubricating the Loop of Sustainability.*
